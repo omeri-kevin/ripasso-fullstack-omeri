@@ -1,8 +1,8 @@
 import { Component, signal } from '@angular/core';
-import { ListaGiochi } from './pages/lista-giochi/lista-giochi';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [ListaGiochi],
+  imports: [RouterOutlet, RouterLink],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
