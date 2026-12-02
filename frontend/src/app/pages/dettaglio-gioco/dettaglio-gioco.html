@@ -4,6 +4,7 @@
   <h2>{{ g.nome }}</h2>
   <p>Prezzo: {{ g.prezzo | currency:'EUR' }}</p>
   <p>Scontato: {{ g.prezzo_scontato | currency:'EUR' }}</p>
+  <button (click)="cart.aggiungi(g)">Aggiungi al carrello</button>
 } @else {
   <p>Caricamento…</p>
 }

@@ -15,4 +15,9 @@ export class GiocoService {
   getGioco(id: number): Observable<Gioco> {
     return this.http.get<Gioco>(`${this.url}/${id}`);
   }
+
+  creaOrdine(o: { cliente: string; totale: number; giochi: number[] })
+      : Observable<{ id: number }> {
+    return this.http.post<{ id: number }>('/api/ordini', o);
+  }
 }
